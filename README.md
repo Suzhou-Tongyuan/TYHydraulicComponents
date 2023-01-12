@@ -1,6 +1,6 @@
 # TYHydraulicComponents
 ## 模型库简介
-TYPneumaticComponents气动元件库，包括活塞、滑阀阀芯、锥阀阀芯、球阀阀芯、孔板阀芯、隔膜、流量控制阀、气体容腔和其他公共组件等。
+TYHydraulicComponents液压元件模型库，包括多种活塞、滑阀芯、锥阀芯、球阀芯、喷嘴挡板阀芯、控制容积等。
 
 
 ## 版本说明
