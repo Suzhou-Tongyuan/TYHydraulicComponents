@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    {
+      "libName": "TYOilMedia ",
+      "projectId": "400",
+      "scope": "PUBLIC",
+      "version": "V2.2.0"
+    }
+  ]
+}
