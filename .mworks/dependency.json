@@ -1,10 +1,1 @@
-{
-  "dependencies": [
-    {
-      "libName": "TYOilMedia ",
-      "projectId": "400",
-      "scope": "PUBLIC",
-      "version": "V2.2.0"
-    }
-  ]
-}
+{"dependencies":[{"libName":"TYOilMedia ","projectId":"400","scope":"PUBLIC","version":"V2.2.0"}],"modelicaVersion":"3.2.3"}
