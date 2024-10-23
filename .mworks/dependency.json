@@ -1,1 +1,1 @@
-{"dependencies":[{"libName":"TYOilMedia ","projectId":"400","scope":"PUBLIC","version":"v2.2.1"}],"modelicaVersion":"4.0.0.TY.1"}
+{"dependencies":[{"libName":"TYOilMedia ","projectId":"400","scope":"PUBLIC","version":"v2.2.1"},{"libName":"TYHydraulics","projectId":"397","scope":"PUBLIC","version":"v2.2.1"}],"modelicaVersion":"4.0.0.TY.1"}
